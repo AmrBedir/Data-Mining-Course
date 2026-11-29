@@ -1,0 +1,10 @@
+### SYSTEM INVENTORY REPORT ###
+GENERATED: 2026-02-27
+LOCATION: LAB-01
+--------------------------------
+Asset_ID    Condition    Memory
+A201        Excellent    16GB
+A202        ?            .
+A203        Good         32GB
+A204        Needs_Repair .
+### END OF REPORT ###

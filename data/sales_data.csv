@@ -1,0 +1,11 @@
+Transaction_ID,Product_Name,Category
+1001,Monitor,Hardware
+1002,Keyboard,Hardware
+1003,Mouse,Hardware
+1004,Laptop,Systems
+1005,Tablet,Systems
+1006,Printer,Office
+1007,Scanner,Office
+1008,Router,Network
+1009,Webcam,Hardware
+1010,Mic,Audio
