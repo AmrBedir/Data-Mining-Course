@@ -1,0 +1,15 @@
+name: ❓ Question
+description: Ask about a topic, a task, or how something works
+labels: ["question"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic or file
+      placeholder: Apriori / final-project/03_SMS_Spam_Naive_Bayes
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

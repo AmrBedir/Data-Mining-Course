@@ -1,0 +1,24 @@
+name: 🐞 Bug / mistake
+description: Something doesn't run, or a result or explanation is wrong
+labels: ["bug"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: Which notebook or script?
+      placeholder: notebooks/03_KNN_Classifier_Diabetes.ipynb
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong?
+      description: Paste the error or describe the mistake.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Python 3.11, pandas 2.2, Windows / Colab

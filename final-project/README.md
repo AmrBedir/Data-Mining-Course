@@ -1,4 +1,13 @@
-# Machine Learning Tasks
+# Final Project: Machine Learning Tasks
+
+Four end-to-end tasks, each in its own folder with its dataset and an `app.py` that trains and evaluates the model. All tasks use an 80/20 train/test split with `random_state=42`.
+
+| Task | Algorithm | Result |
+|------|-----------|--------|
+| Iris | Decision Tree | Accuracy 1.00 |
+| Diabetes | k-NN (k=5) | Accuracy 0.66 |
+| SMS Spam | Multinomial Naive Bayes | Accuracy 0.98 |
+| Insurance | Linear Regression | R² 0.78 |
 
 ## 🧠 Task 1: Iris Classification using Decision Tree
 
@@ -15,6 +24,10 @@ We selected the Decision Tree Classifier because it builds a model using logical
 
 ### 📈 Evaluation  
 We use a Confusion Matrix to visualize correct and incorrect predictions across the three flower species.
+
+**Run:** `python final-project/01_Iris_Decision_Tree/app.py`
+
+<p align="center"><img src="../assets/iris_confusion_matrix.png" width="420" alt="Iris confusion matrix"></p>
 
 ---
 
@@ -39,7 +52,11 @@ We selected k = 5 neighbors.
 We generate a Classification Report to measure:
 - Precision  
 - Recall  
-- F1-score  
+- F1-score
+
+**Run:** `python final-project/02_Diabetes_KNN/app.py`
+
+<p align="center"><img src="../assets/diabetes_confusion_matrix.png" width="420" alt="Diabetes confusion matrix"></p>
 
 ---
 
@@ -62,7 +79,11 @@ It predicts the class based on the probability of words appearing in each catego
 ### 📈 Evaluation  
 We use a Confusion Matrix to:
 - Verify spam detection accuracy  
-- Ensure important ham messages are not misclassified  
+- Ensure important ham messages are not misclassified
+
+**Run:** `python final-project/03_SMS_Spam_Naive_Bayes/app.py`
+
+<p align="center"><img src="../assets/spam_confusion_matrix.png" width="420" alt="Spam confusion matrix"></p>
 
 ---
 
@@ -86,4 +107,10 @@ y = β0 + β1x1 + β2x2 + ... + βnxn
 ### 📈 Evaluation  
 We evaluate the model using:
 - Mean Squared Error (MSE) → Measures prediction error  
-- R-squared (R² Score) → Measures how well the model fits the data  
+- R-squared (R² Score) → Measures how well the model fits the data
+
+**Run:** `python final-project/04_Insurance_Linear_Regression/app.py`
+
+<p align="center"><img src="../assets/insurance_actual_vs_predicted.png" width="520" alt="Insurance actual vs predicted"></p>
+
+Smokers (orange) form a clearly separate, higher-cost group, which is why `smoker` is the strongest feature in the model.
