@@ -24,7 +24,7 @@ Thanks for wanting to help! This repo is meant for students, so every fix or imp
 
 - Don't commit large files, generated databases (`*.db`, `*.sqlite`), or archives (`*.zip`, `*.rar`).
 - Clear notebook outputs that contain personal information before committing.
-- Be kind. We're all students here. 💙
+- Be kind. We're all students here. 💙 See the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 <div dir="rtl">
 
